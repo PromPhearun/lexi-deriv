@@ -10,7 +10,7 @@
     "check": "node --check bridge/server.mjs && node --check bridge/pipeline.mjs && node --check bridge/config.mjs && node --check bridge/workspace.mjs && node --check bridge/guards.mjs && node --check ui/app.js && for f in bridge/runners/*.mjs; do node --check \"$f\" || exit 1; done"
   },
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "8.23.0"
   },
   "engines": {
     "node": ">=20.12.0"
